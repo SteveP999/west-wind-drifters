@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "west-wind-drifters-sweet-and-easy",
+    "num": "01",
+    "title": "Sweet and Easy",
+    "artist": "West Wind Drifters",
+    "album": "The West Wind Drifters",
+    "trackNumber": 99,
+    "albumOrder": 99,
+    "albumCover": "images/covers/west-wind-drifters-the-west-wind-drifters-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/west-wind-drifters-sweet-and-easy-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/y2fkexjfs7unixbg81kw0/West-Wind-Drifters-Sweet-and-Easy-Dads-Record-Player-Edition.mp3?rlkey=adwn0kckjq1tlcbjtec41diy8&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/y2fkexjfs7unixbg81kw0/West-Wind-Drifters-Sweet-and-Easy-Dads-Record-Player-Edition.mp3?rlkey=adwn0kckjq1tlcbjtec41diy8&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
+  }
+]
