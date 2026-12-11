@@ -5,12 +5,12 @@
     "title": "Sweet and Easy",
     "artist": "West Wind Drifters",
     "album": "The West Wind Drifters",
-    "trackNumber": 99,
-    "albumOrder": 99,
+    "trackNumber": 1,
+    "albumOrder": 1,
     "albumCover": "images/covers/west-wind-drifters-the-west-wind-drifters-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
-    "cover": "images/covers/west-wind-drifters-sweet-and-easy-cover.png",
+    "cover": "images/covers/sweet-and-easy-quartet-at-sunset.png",
     "audio": "https://www.dropbox.com/scl/fi/y2fkexjfs7unixbg81kw0/West-Wind-Drifters-Sweet-and-Easy-Dads-Record-Player-Edition.mp3?rlkey=adwn0kckjq1tlcbjtec41diy8&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/y2fkexjfs7unixbg81kw0/West-Wind-Drifters-Sweet-and-Easy-Dads-Record-Player-Edition.mp3?rlkey=adwn0kckjq1tlcbjtec41diy8&raw=1",
     "videos": [],
@@ -32,7 +32,7 @@
     "album": "The West Wind Drifters",
     "trackNumber": 2,
     "albumOrder": 2,
-    "albumCover": "",
+    "albumCover": "images/covers/west-wind-drifters-the-west-wind-drifters-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/west-wind-drifters-good-night-goodbye-cover.png",
@@ -43,7 +43,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "west-wind-drifters-that-kind-of-magic",
@@ -53,7 +57,7 @@
     "album": "The West Wind Drifters",
     "trackNumber": 3,
     "albumOrder": 3,
-    "albumCover": "",
+    "albumCover": "images/covers/west-wind-drifters-the-west-wind-drifters-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/west-wind-drifters-that-kind-of-magic-cover.png",
@@ -64,6 +68,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]

@@ -2,11 +2,11 @@
   "artist": "West Wind Drifters",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "",
+    "title": "That Kind of Magic",
     "artist": "West Wind Drifters",
-    "album": "",
-    "cover": "",
-    "audioSrc": "",
+    "album": "The West Wind Drifters",
+    "cover": "images/covers/west-wind-drifters-that-kind-of-magic-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/ms0qaxx9a9mty97yed5ny/West-Wind-Drifters-That-Kind-of-Magic-Dads-Record-Player-Edition.mp3?rlkey=tufftu7mby2jotm6nl0e85uch&raw=1",
     "videos": []
   },
   "tracks": []
